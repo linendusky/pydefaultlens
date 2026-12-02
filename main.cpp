@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void geometric_sum() {
-    int acc = 0;
-    int term = 1;
-    for (int i = 0; i < 8; ++i) { acc += term; term *= 2; }
-    (void)acc;
-}
-
 void greatest_divisor() {
     int a = 48, b = 18;
     while (b != 0) {
@@ -37,19 +30,14 @@ void is_even() {
 }
 
 extern "C" int subtle_hollow();
-extern "C" void amber_ember();
-extern "C" void bright_cove();
-extern "C" void sable_kite();
-extern "C" void hidden_lantern();
+extern "C" void amber_fjord();
+extern "C" void frost_prism();
 
 int main() {
-    geometric_sum();
     greatest_divisor();
     least_multiple();
     is_even();
-    amber_ember();
-    bright_cove();
-    sable_kite();
-    hidden_lantern();
+    amber_fjord();
+    frost_prism();
     return subtle_hollow();
 }
